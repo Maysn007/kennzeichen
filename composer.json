@@ -1,0 +1,19 @@
+{
+    "name": "maysn007/kennzeichen",
+    "description": "A library which detects province",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Maysn007\\Kennzeichen\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Mathias Junger",
+            "email": "mjunger@schueler.hakzell.at"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {}
+}
